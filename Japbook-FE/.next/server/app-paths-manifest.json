@@ -1,0 +1,4 @@
+{
+  "/products/[productID]/page": "app/products/[productID]/page.js",
+  "/page": "app/page.js"
+}
